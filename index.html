@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GraphicsFamily - Newsletter Subscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-area">
+            <div class="logo-icon"></div>
+            <span>GRAPHICSFAMILY</span>
+        </div>
+        <nav>
+            <a href="#"><span class="icon">🏠</span>Home</a>
+            <a href="#"><span class="icon">💼</span>Services</a>
+            <a href="#"><span class="icon">ℹ️</span>About</a>
+            <a href="#"><span class="icon">📞</span>Contact</a>
+            <a href="#"><span class="icon">❓</span>FAQ</a>
+            <button class="search-btn">🔍</button>
+        </nav>
+    </header>
+
+    <main class="hero-container">
+
+        <section class="content-col">
+            <h2>Subscribe Now to Our Newsletter</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ducimus distinctio laudantium unde aut hic rem
+                excepturi, quaerat reiciendis iusto eveniet nihil expedita veritatis magnam aliquid?</p>
+
+            <form class="subscription-form" onsubmit="event.preventDefault();">
+                <div class="input-group">
+                    <input type="text" id="userName" placeholder="Your Name" autocomplete="off">
+                </div>
+                <div class="input-group">
+                    <input type="email" id="userEmail" placeholder="Your Email Address" autocomplete="off">
+                </div>
+
+                <button type="button" class="cta-submit-btn" id="sendBtn">
+                    Send <span>➔</span>
+                </button>
+            </form>
+
+            <a href="https://www.graphicsfamily.com" target="_blank" class="footer-url">www.graphicsfamily.com</a>
+        </section>
+
+        <section class="media-col">
+            <div class="asymmetric-wrapper"></div>
+
+            <div class="carousel-indicators">
+                <span class="dot"></span>
+                <span class="dot active"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
